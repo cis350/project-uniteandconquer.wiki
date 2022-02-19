@@ -131,11 +131,13 @@ As a reviewer, I want to click the give reviews button, so that I can give my re
 ## Login / Auth [1]
 As a user, I want to enter my username and password and click the login button, so that I can log in to the system.
 
-Login goes here
+![Login UserFlow](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%201/User%20Flow/user%20flow%20-%20login.png)
 
 ## New user registration (optional) [0.5]
 As a user, I want to click the registration button and fill in my info, so that I can register as a new user. 
 
-Registration goes here
+![Registration UserFlow](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%201/User%20Flow/user%20flow%20-%20register.png)
 
 ## Main page
+![Main Page UserFlow](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%201/User%20Flow/user%20flow%20-%20main%20page.png)
+
