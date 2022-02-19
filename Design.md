@@ -1,3 +1,4 @@
+# User Stories
 ## Mobile App Features [10 + 10 optional]
 Login / Auth [1]
 As a user, I want to enter my username and password and click the login button, so that I can log in to the system.
@@ -124,3 +125,5 @@ As a user, I want to click the visibility management button, so that I can manag
 
 Credit/reputation system (optional) [1.5]
 As a reviewer, I want to click the give reviews button, so that I can give my review to a person from the same group as me.
+
+# User Flow Diagram
