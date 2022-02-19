@@ -143,4 +143,4 @@ As a user, I want to click the registration button and fill in my info, so that 
 
 # Prototypes
 
-[https://www.figma.com/file/FaiEAzBCA6hfMO6gGxJcZC/Unite-and-Conquer-Prototypes?node-id=0%3A1](Link For Figma)
+[Link For Figma](https://www.figma.com/file/FaiEAzBCA6hfMO6gGxJcZC/Unite-and-Conquer-Prototypes?node-id=0%3A1)
