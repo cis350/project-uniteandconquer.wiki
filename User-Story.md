@@ -1,0 +1,126 @@
+## Mobile App Features [10 + 10 optional]
+Login / Auth [1]
+As a user, I want to enter my username and password and click the login button, so that I can log in to the system.
+
+View their list of wish items [1]
+As a user, I want to click the show wishlist button on my personal page, so that I can see what items are on my Wishlist.
+
+Start a new wish item post [0.5]
+As a user, I want to click the post button on the main page, so that I can start a new post and become the owner of the new group.
+
+Join an existing wish item group [0.5]
+As a user, I want to click the Join button in an existing wish item group, so that I can be a member of that group.
+
+Leave a wish item group you are in [0.5]
+As a user, I want to click the “leave” button on the group page, so that I can leave the group.
+
+The owner has the power to kick people from their group [1]
+As a group owner, I want to click the kick button on the drop-down page of a group member, so that I can kick the people from my group.
+
+Delete the post [0.5]
+As a group owner, I want to click the ‘mark post as fulfilled’ button, so that I can close a group.
+
+Chat with other users [3]
+As a user, I want to click the chat button, so that I can chat with the people within a group or an individual.
+
+Receive notifications [2]
+As a user, I want to click the manage notification button, so that I can choose the notification modes. (Chat messages, group status updates …)
+
+Tags groups (optional) [0.5]
+As a group owner, I want to click the add tags button, so that I can add tags to my post.
+
+Filter by tags (optional) [0.5]
+As a user, I want to click the filter button, so that I can filter on the tags of all posts and only see posts with that tag.
+
+Preference (optional) [1]
+As a user, I want to click the preference button, so that I can add my preference about tags, then I can receive the item recommendation provided the tags that I selected.
+
+Search for items by keyword (optional) [1.5]
+As a user, I want to enter the keyword and click the search button, so that I can retrieve all relevant posts.
+
+Search for a user by name (optional) [1.5]
+As a user, I want to enter a person’s name and click the search button, so that I can find the person’s detailed information.
+
+Add/remove friends (optional) [0.5] 
+As a user, I want to click on “friend”/”unfriend” to add or remove a user as a friend.
+
+Show friends list (optional) [0.5]
+As a user, I want to click the ‘show friends wish lists’ button so that I can see what items are in my friend's Wishlist.
+
+Recommend item to friend (optional) [0.5]
+As a user, I want to click the recommend item button, so that I can recommend items from my Wishlist to my friends, and this will auto-generate a chat message.)
+
+Wishlist privacy (optional) [1]
+As a user with friendship, I want to click the hide button, so that I can hide the items in my Wishlist from being seen.
+
+Visibility (optional) [0.5]
+As a user, I want to click the visibility management button, so that I can manage the visibility of my personal information / Wishlist. (Private, only to friend, visible to everyone)
+
+Credit/reputation system (optional) [1.5]
+As a reviewer, I want to click the give reviews button, so that I can give my review to a person from the same group as me.
+
+New user registration (optional) [0.5]
+As a user, I want to click the registration button and fill in my info, so that I can register as a new user. 
+## Web App Features (14 + 6 optional)
+Login / Auth [1]
+As a user, I want to enter my username and password and click the login button, so that I can log in to the system.
+
+New user registration [0.5]
+As a user, I want to click the registration button and fill in my info, so that I can register as a new user. 
+
+View their list of wish items [1]
+As a user, I want to click the show wishlist button on my personal page, so that I can see what items are on my Wishlist.
+
+Start a new wish item post [0.5]
+As a user, I want to click the post button on the main page, so that I can start a new post and become the owner of the new group.
+
+Join an existing wish item group [0.5]
+As a user, I want to click the Join button in an existing wish item group, so that I can be a member of that group.
+
+Leave a wish item group you are in [0.5]
+As a user, I want to click the “leave” button on the group page, so that I can leave the group.
+
+The owner has the power to kick people from their group [1]
+As a group owner, I want to click the kick button on the drop-down page of a group member, so that I can kick the people from my group.
+
+Delete the post [0.5]
+As a group owner, I want to click the ‘mark post as fulfilled’ button, so that I can close a group.
+
+Chat with other users [3]
+As a user, I want to click the chat button, so that I can chat with the people within a group or an individual.
+
+Receive notifications [2]
+As a user, I want to click the manage notification button, so that I can choose the notification modes. (Chat messages, group status updates …)
+
+Tags groups [0.5]
+As a group owner, I want to click the add tags button, so that I can add tags to my post.
+
+Filter by tags [0.5]
+As a user, I want to click the filter button, so that I can filter on the tags of all posts and only see posts with that tag.
+
+Preference [1]
+As a user, I want to click the preference button, so that I can add my preference about tags, then I can receive the item recommendation provided the tags that I selected.
+
+Search for items by keyword [1.5]
+As a user, I want to enter the keyword and click the search button, so that I can retrieve all relevant posts.
+
+Search for a user by name (optional) [1.5]
+As a user, I want to enter a person’s name and click the search button, so that I can find the person’s detailed information.
+
+Add/remove friends (optional) [0.5] 
+As a user, I want to click on “friend”/”unfriend” to add or remove a user as a friend.
+
+Show friends list (optional) [0.5]
+As a user, I want to click the ‘show friends wish lists’ button so that I can see what items are in my friend's Wishlist.
+
+Recommend item to friend (optional) [0.5]
+As a user, I want to click the recommend item button, so that I can recommend items from my Wishlist to my friends, and this will auto-generate a chat message.)
+
+Wishlist privacy (optional) [1]
+As a user with friendship, I want to click the hide button, so that I can hide the items in my Wishlist from being seen.
+
+Visibility (optional) [0.5]
+As a user, I want to click the visibility management button, so that I can manage the visibility of my personal information / Wishlist. (Private, only to friend, visible to everyone)
+
+Credit/reputation system (optional) [1.5]
+As a reviewer, I want to click the give reviews button, so that I can give my review to a person from the same group as me.
