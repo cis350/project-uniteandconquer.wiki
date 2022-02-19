@@ -1,5 +1,5 @@
 ### Team Agreement
-1. 
+## 1. Working Hours
 * Weekly sprint meetings with PM: 18:00-19:00 on Tuesday
 * Respond to each other’s questions and PRs within 24 hours
   * Notify in advance if you cannot meet this rule
