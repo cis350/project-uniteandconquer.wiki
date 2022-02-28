@@ -141,6 +141,9 @@ As a user, I want to click the registration button and fill in my info, so that 
 ## Main page
 ![Main Page UserFlow](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%201/User%20Flow/user%20flow%20-%20main%20page.png)
 
+## Setting page
+[Setting page](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%202/Setting%20userflow.png)
+
 # Prototypes
 
 [Link For Figma](https://www.figma.com/file/FaiEAzBCA6hfMO6gGxJcZC/Unite-and-Conquer-Prototypes?node-id=0%3A1)
