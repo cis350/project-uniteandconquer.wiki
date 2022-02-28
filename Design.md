@@ -144,8 +144,11 @@ As a user, I want to click the registration button and fill in my info, so that 
 ## Setting page
 ![Setting page](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%202/Setting%20userflow.png)
 
-## chat page
+## Chat page
 ![Chat User Flow](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%202/chat.png)
+
+## Create Post page
+![Create Post User Flow](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%202/create_post.png)
 
 # Prototypes
 
