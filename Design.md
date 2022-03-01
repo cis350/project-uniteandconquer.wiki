@@ -154,7 +154,7 @@ As a user, I want to click the registration button and fill in my info, so that 
 ![Create Post User Flow](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%202/create_post.png)
 
 ## Post Detail Page
-![Post Detail Page](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%202/User%20Profile%20Page..drawio.png)
+![Post Detail Page](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%202/Post_Details_Userflow.drawio.png)
 
 # Prototypes
 
