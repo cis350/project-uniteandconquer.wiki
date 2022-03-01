@@ -153,6 +153,9 @@ As a user, I want to click the registration button and fill in my info, so that 
 ## Create Post page
 ![Create Post User Flow](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%202/create_post.png)
 
+## Post Detail Page
+![Post Detail Page](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%202/Post%20Detail%20User%20Flow.drawio.png)
+
 # Prototypes
 
 [Link For Figma](https://www.figma.com/file/FaiEAzBCA6hfMO6gGxJcZC/Unite-and-Conquer-Prototypes?node-id=0%3A1)
