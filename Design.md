@@ -142,7 +142,7 @@ As a user, I want to click the registration button and fill in my info, so that 
 ![Main Page UserFlow](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%201/User%20Flow/main_page.drawio.png)
 
 ## Profile Page
-![Profile Page User Flow](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%202/User_Profile_Page.drawio.png)
+![Profile Page User Flow](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%202/User%20Profile%20Page.drawio.png)
 
 ## Setting page
 ![Setting page](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%202/Setting%20userflow.png)
