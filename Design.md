@@ -136,7 +136,7 @@ As a user, I want to enter my username and password and click the login button, 
 ## New user registration (optional) [0.5]
 As a user, I want to click the registration button and fill in my info, so that I can register as a new user. 
 
-![Registration UserFlow](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%201/User%20Flow/user%20flow%20-%20register.png)
+![Registration UserFlow](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%202/register.png)
 
 ## Main page
 ![Main Page UserFlow](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%201/User%20Flow/main_page.drawio.png)
