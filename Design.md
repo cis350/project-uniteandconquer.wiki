@@ -156,6 +156,20 @@ As a user, I want to click the registration button and fill in my info, so that 
 ## Post Detail Page
 ![Post Detail Page](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%202/Post_Details_Userflow.drawio.png)
 
+# Sequence diagram
+
+## Login sequence diagram
+![Login - sequence](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%203/Sequence%20diagram%20-%20Login.png)
+
+## Registration sequence diagram
+![Registration - sequence](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%203/Sequence%20diagram%20-%20Registration.png)
+
+## Create Post sequence diagram
+![Create Post - sequence](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%203/Sequence%20diagram%20-%20Create%20Post.png)
+
+## Post Detail sequence diagram
+![Post Detail - sequence](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%203/Sequence%20diagram%20-%20Post%20Detail.png)
+
 # Prototypes
 
 [Link For Figma](https://www.figma.com/file/FaiEAzBCA6hfMO6gGxJcZC/Unite-and-Conquer-Prototypes?node-id=0%3A1)
