@@ -176,7 +176,7 @@ As a user, I want to click the registration button and fill in my info, so that 
 ## profile page display profile sequence diagram
 ![display profile](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%203/profilepage_displayProfile.jpg)
 
-##setting page sequence diagram
+## setting page sequence diagram
 - notification
 ![notification](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%203/settingpage_notification.jpg)
 - update interest
