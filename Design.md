@@ -170,6 +170,25 @@ As a user, I want to click the registration button and fill in my info, so that 
 ## Post Detail sequence diagram
 ![Post Detail - sequence](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%203/Sequence%20diagram%20-%20Post%20Detail.png)
 
+## home page display post sequence diagram
+![display post](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%203/homepage_displayPost.jpg)
+
+## profile page display profile sequence diagram
+![display profile](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%203/profilepage_displayProfile.jpg)
+
+##setting page sequence diagram
+- notification
+![notification](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%203/settingpage_notification.jpg)
+- update interest
+![update interest](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%203/settingpage_updateInterest.jpg)
+- update password
+![update password](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%203/settingpage_updatePassword.jpg)
+- update personal info
+![update personal info](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%203/settingpage_updatePersonalInfo.jpg)
+
+## chat page send message sequence diagram
+![send message](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%203/chatpage_sendMessage.jpg)
+
 # Prototypes
 
 [Link For Figma](https://www.figma.com/file/FaiEAzBCA6hfMO6gGxJcZC/Unite-and-Conquer-Prototypes?node-id=0%3A1)
