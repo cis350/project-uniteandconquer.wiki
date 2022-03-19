@@ -177,9 +177,9 @@ As a user, I want to click the registration button and fill in my info, so that 
 ![display profile](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%203/profilepage_displayProfile.jpg)
 
 ## setting page sequence diagram
-- updates other than password
+### updates other than password
 ![setting page - other than password](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%203/settingpage_other_than_password.jpg)
-- update password
+### update password
 ![update password](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%203/settingpage_updatePassword.jpg)
 
 
