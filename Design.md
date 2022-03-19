@@ -177,14 +177,15 @@ As a user, I want to click the registration button and fill in my info, so that 
 ![display profile](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%203/profilepage_displayProfile.jpg)
 
 ## setting page sequence diagram
-- notification
-![notification](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%203/settingpage_notification.jpg)
 - update interest
 ![update interest](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%203/settingpage_updateInterest.jpg)
 - update password
 ![update password](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%203/settingpage_updatePassword.jpg)
 - update personal info
 ![update personal info](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%203/settingpage_updatePersonalInfo.jpg)
+
+## notification
+![notification](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%203/settingpage_notification.jpg)
 
 ## chat page send message sequence diagram
 ![send message](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%203/chatpage_sendMessage.jpg)
