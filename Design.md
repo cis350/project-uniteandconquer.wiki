@@ -182,7 +182,8 @@ As a user, I want to click the registration button and fill in my info, so that 
 ### update password
 ![update password](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%203/settingpage_updatePassword.jpg)
 
-
+## Notification
+![Notification](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%203/settingpage_notification.jpg)
 ## chat page send message sequence diagram
 ![send message](https://github.com/cis350/project-uniteandconquer/blob/main/Design/Sprint%203/chatpage_sendMessage.jpg)
 
