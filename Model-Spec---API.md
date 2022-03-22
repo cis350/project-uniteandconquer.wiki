@@ -104,7 +104,7 @@
 * Parameters: `userId` (ObjectId of User), `chatId` (objectID of Chat), `message`
 * Returns: `success (boolean), error?`
 
-# DB Specification
+# Model Specification
 * Schema: [] = array
 ## User 
 * `_id (ObjectId)`
