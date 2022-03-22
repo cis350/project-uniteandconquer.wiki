@@ -6,28 +6,30 @@
 * Fields will be returned via a callback function
 ## UserDB
 ### createUser (POST)
-* Description: Create a user account based on parameters. Will return `id (userID)` if `success` and `error` otherwise.
-* Parameters: `phone ({countryCode, phoneNumber}), email, password, firstName, lastName, interests ([string] of tags)`
-  * Note: `phone` and `email` must both be unique
+* Description: Create a user account based on parameters. Will return `id` (userID) if `success` and `error` otherwise.
+* Parameters: `countryCode, phoneNumber, email, password, firstName, lastName, interests ([string] of tags)`
+  * Note: `phone` (combination of `countryCode` and `phoneNumber`) and `email` must both be unique
 * Returns: `success (boolean), id? (ObjectId of User), error?`
 ### loginUserWithPhone (POST)
 * Description: Checks if a user with the specified phone and password exists.
-* Parameters: `phone, password`
+* Parameters: `countryCode, phoneNumber, password`
 * Returns: `success (boolean), id? (ObjectId of User), error?`
 ### loginUserWithEmail (POST)
 * Description: Checks if a user with the specified email and password exists.
 * Parameters: `email, password`
 * Returns: `success (boolean), id? (ObjectId of User), error?`
-### modifyUser (POST)
+### modifyUser (PUT)
 * Description: Modifies a user account info based on parameters. 
-* Parameters: `id (ObjectId of User), fieldToChange (int), newValue (of the corresponding type)`
+* Parameters: `id (ObjectId of User), fieldToChange (int), newValue (of the corresponding type)`, `oldPassword?`
   * Note: Possible meanings of `fieldToChange`: `0=phone, 1=email, 2=password, 3=firstName, 4=lastName, 5=interests`
   * Note: if changing `phone` or `email`, fail if the `newValue` is already associated with some User
+  * Note: `newValue` is an object of `{countryCode, phoneNumber}` if `fieldToChange=0`
+  * Note: the `oldPassword` field is only needed if `fieldToChange=2`
 * Returns: `success (boolean), error?`
 ### getUserDetails (GET)
 * Description: Gets most of the user’s information to be displayed on the profile page or the settings page. 
 * Parameters: `id (ObjectId of User)`
-* Returns: `success (boolean), user?: {phone, email, firstName, lastName, [interests], [wishList]}, error?`
+* Returns: `success (boolean), user?: {phone, email, firstName, lastName, [interests], [posts: {id, itemName, itemNumTarget, itemNumCurrent, pricePerItem, ownerName, status, [tags]}], [wishList: {id, itemName, itemNumTarget, itemCurrent, pricePerItem, ownerName, status, [tags]}]}, error?`
 
 ## PostDB
 ### addPost (POST)
@@ -42,17 +44,64 @@
 * Description: Get the details, group info, and comments for a specific post. 
 * Parameters: `id (ObjectId of Post)`
 * Returns: `success (boolean), itemName, itemNumTarget (int), itemNumCurrent (int), pricePerItem (float), itemURL, itemDescription, owner: {firstName, lastName, phone, email}, group: [{firstName, lastName, quantity}], comments: [{content, author: {firstName, lastname}, createdAt}]?, createdAt, status (int), [tags], error?`
-### getAllPosts (GET)
-* Description: Get all posts sorted in inverse order of creation time for the home page.
+### getAllPosts (GET) (INTERNAL)
+* Description: Get all posts sorted in inverse order of creation time.
 * Parameters: (none)
 * Returns: `success (boolean), [{id (ObjectId of Post), itemName, pricePerItem (float), createdAt, [tags]}], error?`
+### getSortedPostsInRange (GET)
+* Description: Get a subsection of posts sorted in inverse order of creation time to be displayed on the home page.
+* Parameters: `startIdx (int, inclusive), endIdx (int, exclusive)`
+* Returns: `success (boolean), [{id (ObjectId of Post), itemName, pricePerItem (float), createdAt, [tags]}], error?`
+### getSortedPostsByTags (GET)
+* Description: Get a subsection of posts matching the given tags sorted in inverse order of creation time to be displayed on the home page.
+* Parameters: `startIdx (int, inclusive), endIdx (int, exclusive), [tags]`
+* Returns: `success (boolean), [{id (ObjectId of Post), itemName, pricePerItem (float), createdAt, [tags]}], error?`
+### getSortedPostsByKeyword (GET)
+* Description: Get a subsection of posts matching the given keyword sorted in inverse order of creation time to be displayed on the home page.
+* Parameters: `startIdx (int, inclusive), endIdx (int, exclusive), keyword`
+* Returns: `success (boolean), [{id (ObjectId of Post), itemName, pricePerItem (float), createdAt, [tags]}], error?`
 ### joinGroup(POST)
-* Description: Add a user to a group associated with a post.
+* Description: Add a user to a group associated with a post. Do nothing if the user is already in the group.
 * Parameters: `userId (ObjectId of User), postId (ObjectId of Post), quantity (int)`
 * Returns: `success (boolean), error?`
 ### leaveGroup(POST)
-* Description: Delete a user from a group associated with a post.
+* Description: Delete a user from a group associated with a post. Do nothing if the user is not in the group.
 * Parameters: `userId (ObjectId of User), postId (ObjectId of Post)`
+* Returns: `success (boolean), error?`
+### changePostStatus (POST)
+* Description: Change the status of a post (only the owner can perform this operation)
+* Parameters: `userId` (ObjectId of User who initiated action/currently logged in), `postId` (ObjectId of Post), `newStatus` (int)
+  * Note: possible meanings of `newStatus`: `0` = open and target unreached, `1` = open and target reached, `2` = locked, `3` = closed
+* Returns: `success (boolean), error?`
+## NotificationDB
+### createNotification (POST)
+* Description: Creates a new notification 
+* Parameters: `[id] (ObjectId of Users to notify), content`
+* Returns: `success (boolean), error?`
+### getUnreadNotifications (GET)
+* Description: Gets the unread notifications to display on the notification page
+* Parameters: `id (ObjectId of User)`
+* Returns: `success (boolean), content, createdAt, error?`
+## ChatDB
+### createChat (POST)
+* Description: Create a chat based on parameters. Will return `id` (ObjectId of Chat) if `success` and `error` otherwise.
+* Parameters: `id (ObjectId of Post), [members]? (ObjectId of User)`
+* Returns: `success (boolean), id? (ObjectId of Chat), error?`
+### joinChat (POST)
+* Description: Add the specified user to the specified chat; do nothing if the user is already in the chat.
+* Parameters: `userId` (ObjectId of User), `chatId` (ObjectId of Chat)
+* Returns: `success (boolean), error?`
+### leaveChat (POST)
+* Description: Remove the specified user from the specified chat; do nothing if the user is not in the chat.
+* Parameters: `userId` (ObjectId of User), `chatId` (ObjectId of Chat)
+* Returns: `success (boolean), error?`
+### getUnreadChatMessages (GET)
+* Description: Gets the unread chat messages to display on the chat page
+* Parameters: `userId` (ObjectId of User), `chatId` (ObjectId of Chat)
+* Returns: `success (boolean), author, content, createdAt, error?`
+### sendMessage (POST)
+* Description: Allows the user to send a message in a chat
+* Parameters: `userId` (ObjectId of User), `chatId` (objectID of Chat), `message`
 * Returns: `success (boolean), error?`
 
 # DB Specification
@@ -66,8 +115,8 @@
 * `lastName (string)`
 * `interests ([string] of tags)`
 * `wishList ([ObjectId] of Posts)`
+* `posts ([ObjectId] of Posts)` (posts owned by the user or the user is involved in)
 * `chats ([ObjectId] of Chats)`
-* `lastActionTimestamp (string)`
 * `friends ([ObjectId] of Users)` (if implement friendship)
 * `reputation (float)` (if implement reputation system)
 
@@ -80,14 +129,14 @@
 * `itemURL (string)`
 * `itemDescription (string)`
 * `ownerID (ObjectId of User)`
+* `ownerName (string)`
 * `group ([{userId (ObjectId of User), quantity (int)}])`
-* `comments ([{content (string), author (ObjectId of User), createdAt (string)}])`
+* `comments ([{content (string), author (ObjectId of User), authorName, createdAt (string)}])`
 * `createdAt (string)`
-* `status (int, 0 = open, 1 = full, 2 = locked)`
-  * Open = new members can join
-  * Full = no new members can join, existing members can leave
+* `status` (int, `0` = open and target unreached, `1` = open and target reached, `2` = locked, `3` = closed)
   * Locked = no change in members allowed
     * Meant to imply purchase/arrangement is in progress 
+  * Closed = fulfilled and archived
 * `tags ([string])`
 
 ## Tag
@@ -99,8 +148,7 @@
 ## Notification
 * `_id (ObjectId)`
 * `content (string)`
-* `user (ObjectId of User)`
-* `isSeen (bool)`
+* `readStatus: [{user (ObjectId of User), hasSeen (bool)}]`
 * `createdAt (string)`
 
 ## Chat
@@ -113,3 +161,5 @@
 * `createdAt (string)`
 * `sender (ObjectId of User)`
 * `content (string)`
+* `readStatus: [{user (ObjectId of User), hasSeen (bool)}]`
+  * Whether each recipient has read the message
