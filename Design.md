@@ -27,14 +27,14 @@ As a user, I want to click the chat button, so that I can chat with the people w
 Receive notifications [2]
 As a user, I want to click the manage notification button, so that I can choose the notification modes. (Chat messages, group status updates …)
 
-Tags groups (optional) [0.5]
-As a group owner, I want to click the add tags button, so that I can add tags to my post.
+Tag posts [0.5]
+As a user, I want to select at least one tag for my new post when creating a post.
+
+Settings [1]
+As a user, I want to go to the settings page, on which I can change my own account information including phone, email, first name, last name, password (after a second auth validation), and tags I'm interested in.
 
 Filter by tags (optional) [0.5]
 As a user, I want to click the filter button, so that I can filter on the tags of all posts and only see posts with that tag.
-
-Preference (optional) [1]
-As a user, I want to click the preference button, so that I can add my preference about tags, then I can receive the item recommendation provided the tags that I selected.
 
 Search for items by keyword (optional) [1.5]
 As a user, I want to enter the keyword and click the search button, so that I can retrieve all relevant posts.
