@@ -76,8 +76,8 @@
 ## NotificationDB
 ### createNotification (POST)
 * Description: Creates a new notification 
-* Parameters: `[id] (ObjectId of Users to notify), content`
-* Returns: `success (boolean), error?`
+* Parameters: `userIds: [userId] (ObjectId of Users to notify), content`
+* Returns: `success (boolean), id? (ObjectId of Notification), error?`
 ### getUnreadNotifications (GET)
 * Description: Gets the unread notifications to display on the notification page
 * Parameters: `id (ObjectId of User)`
