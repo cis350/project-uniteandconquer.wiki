@@ -39,7 +39,7 @@
 ### addComment (POST)
 * Description: Add a comment to a specific post 
 * Parameters: `authorId (ObjectId of User), postId (ObjectId of Post), content`
-* Returns: `success (boolean), error?`
+* Returns: `success (boolean), id? (ObjectId of Comment), error?`
 ### getPost (GET)
 * Description: Get the details, group info, and comments for a specific post. 
 * Parameters: `id (ObjectId of Post)`
