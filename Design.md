@@ -101,8 +101,8 @@ As a group owner, I want to click the add tags button, so that I can add tags to
 Filter by tags [0.5]
 As a user, I want to click the filter button, so that I can filter on the tags of all posts and only see posts with that tag.
 
-Preference [1]
-As a user, I want to click the preference button, so that I can add my preference about tags, then I can receive the item recommendation provided the tags that I selected.
+Settings [1]
+As a user, I want to go to the settings page, on which I can change my own account information including phone, email, first name, last name, password (after a second auth validation), and tags I'm interested in.
 
 Search for items by keyword [1.5]
 As a user, I want to enter the keyword and click the search button, so that I can retrieve all relevant posts.
