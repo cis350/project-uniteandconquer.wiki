@@ -24,7 +24,7 @@
   * Note: Possible meanings of `fieldToChange`: `0=phone, 1=email, 2=password, 3=firstName, 4=lastName, 5=interests`
   * Note: if changing `phone` or `email`, fail if the `newValue` is already associated with some User
   * Note: `newValue` is an object of `{countryCode, phoneNumber}` if `fieldToChange=0`
-  * Note: the `oldPassword` field is only needed if `fieldToChange=2`
+  * Note: the `oldPassword` field is only non-null if `fieldToChange=2`
 * Returns: `success (boolean), error?`
 ### getUserDetails (GET)
 * Description: Gets most of the user’s information to be displayed on the profile page or the settings page. 
