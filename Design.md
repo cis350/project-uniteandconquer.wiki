@@ -1,5 +1,5 @@
 # User Stories
-## Mobile App Features [10 + 10 optional]
+## Mobile App Features [10.5 + 10 optional]
 Login / Auth [1]
 As a user, I want to enter my username and password and click the login button, so that I can log in to the system.
 
@@ -8,6 +8,8 @@ As a user, I want to click the show wishlist button on my personal page, so that
 
 Start a new wish item post [0.5]
 As a user, I want to click the post button on the main page, so that I can start a new post and become the owner of the new group.
+
+Add comments to an existing post [0.5]. As a user, I want to put down comment s and click comment button in post detail page, so that I can add a comment to that post.
 
 Join an existing wish item group [0.5]
 As a user, I want to click the Join button in an existing wish item group, so that I can be a member of that group.
