@@ -43,7 +43,7 @@
 ### getPost (GET)
 * Description: Get the details, group info, and comments for a specific post. 
 * Parameters: `id (ObjectId of Post)`
-* Returns: `success (boolean), itemName, itemNumTarget (int), itemNumCurrent (int), pricePerItem (float), itemURL, itemDescription, owner: {firstName, lastName, phone, email}, group: [{firstName, lastName, quantity}], comments: [{content, author: {firstName, lastname}, createdAt}]?, createdAt, status (int), [tags], error?`
+* Returns: `success (boolean), post: {itemName, itemNumTarget (int), itemNumCurrent (int), pricePerItem (float), itemURL, itemDescription, owner: {firstName, lastName, phone, email}, group: [{firstName, lastName, quantity}], comments: [{content, author: {firstName, lastname}, createdAt}]?, createdAt, status (int), [tags]}, error?`
 ### getAllPosts (GET) (INTERNAL)
 * Description: Get all posts sorted in inverse order of creation time.
 * Parameters: (none)
