@@ -3,8 +3,8 @@
 Login / Auth [1]
 As a user, I want to enter my username and password and click the login button, so that I can log in to the system.
 
-View their list of wish items [1]
-As a user, I want to click the show wishlist button on my personal page, so that I can see what items are on my Wishlist.
+View their list of wish items and posted items [1]
+As a user, I want to click the show wishlist button on my personal page, so that I can see what items are on my Wishlist, and another button to see the posts I'm involved in (created posts).
 
 Start a new wish item post [0.5]
 As a user, I want to click the post button on the main page, so that I can start a new post and become the owner of the new group.
