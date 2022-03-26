@@ -78,14 +78,18 @@
 * Description: Creates a new notification 
 * Parameters: `userIds: [userId] (ObjectId of Users to notify), content`
 * Returns: `success (boolean), id? (ObjectId of Notification), error?`
-### getUnreadNotifications (GET)
-* Description: Gets the unread notifications to display on the notification page
-* Parameters: `id (ObjectId of User)`
-* Returns: `success (boolean), content, createdAt, error?`
+### getNotificationsForUser (GET) (INTERNAL)
+* Description: Gets all notifications for an user sorted in reverse order by creation time
+* Parameters: `userId (ObjectId of User)`
+* Returns: `success (boolean), notifications: [{content, createdAt}], error?`
+### getNotificationsForUserInRange (GET)
+* Description: Gets the subset of notifications for an user in the range of startIdx-th (inclusive) to endIdx-th (exclusive) in the array of notifications sorted in reverse order by creation time; if the total number of notifications is smaller than the length of the range, all posts are returned. Used for display in the notification component
+* Parameters: `userId (ObjectId of User), startIdx (int), endIdx (int)`
+* Returns: `success (boolean), notifications: [{content, createdAt}], error?`
 ## ChatDB
 ### createChat (POST)
 * Description: Create a chat based on parameters. Will return `id` (ObjectId of Chat) if `success` and `error` otherwise.
-* Parameters: `id (ObjectId of Post), [members]? (ObjectId of User)`
+* Parameters: `postId (ObjectId of Post), members: [userId]? (ObjectId of User)`
 * Returns: `success (boolean), id? (ObjectId of Chat), error?`
 ### joinChat (POST)
 * Description: Add the specified user to the specified chat; do nothing if the user is already in the chat.
@@ -95,14 +99,18 @@
 * Description: Remove the specified user from the specified chat; do nothing if the user is not in the chat.
 * Parameters: `userId` (ObjectId of User), `chatId` (ObjectId of Chat)
 * Returns: `success (boolean), error?`
-### getUnreadChatMessages (GET)
-* Description: Gets the unread chat messages to display on the chat page
-* Parameters: `userId` (ObjectId of User), `chatId` (ObjectId of Chat)
-* Returns: `success (boolean), author, content, createdAt, error?`
-### sendMessage (POST)
-* Description: Allows the user to send a message in a chat
-* Parameters: `userId` (ObjectId of User), `chatId` (objectID of Chat), `message`
-* Returns: `success (boolean), error?`
+### getChatMessages (GET) (INTERNAL)
+* Description: Gets all chat messages in a given chat sorted in chronological order by creation time
+* Parameters: `chatId (ObjectId of Chat)`
+* Returns: `success (boolean), messages: [{author, content, createdAt}], error?`
+### getChatMessagesInRange (GET)
+* Description: Gets chat messages in a given chat in the range specified by `startIdx` (inclusive) and `endIdx` (exclusive) in reverse order by creation time but returned in forward order of creation time. For instance, if `startIdx` is 0 and `endIdx` is 20, gets the 20 newest messages in chronological order. If the total number of chat messages is smaller than the length of the range, return all chat messages in chronological order.
+* Parameters: `chatId (ObjectId of Chat), startIdx (int), endIdx (int)`
+* Returns: `success (boolean), messages: [{author, content, createdAt}], error?`
+### createMessage (POST)
+* Description: Creates a message sent by a given user in a given chat with the given content. Returns the id of the message if success and error otherwise.
+* Parameters: `userId` (ObjectId of User), `chatId` (objectID of Chat), `content`
+* Returns: `success (boolean), id? (ObjectId of Message), error?`
 
 # Model Specification
 * Schema: [] = array
@@ -117,6 +125,8 @@
 * `wishList ([ObjectId] of Posts)`
 * `posts ([ObjectId] of Posts)` (posts owned by the user or the user is involved in)
 * `chats ([ObjectId] of Chats)`
+* lastCheckNotificationTimestamp (string)
+  * Updated when the user makes an action (mouseclick, scrolling) inside the notifications component
 * `friends ([ObjectId] of Users)` (if implement friendship)
 * `reputation (float)` (if implement reputation system)
 
@@ -148,12 +158,11 @@
 ## Notification
 * `_id (ObjectId)`
 * `content (string)`
-* `readStatus: [{user (ObjectId of User), hasSeen (bool)}]`
 * `createdAt (string)`
 
 ## Chat
 * `_id (ObjectId)`
-* `members ([ObjectId] of Users)`
+* `members: [{userId (ObjectId of User), lastActiveTimestamp (string)}]`
 
 ## Message
 * `_id (ObjectId)`
@@ -161,5 +170,3 @@
 * `createdAt (string)`
 * `sender (ObjectId of User)`
 * `content (string)`
-* `readStatus: [{user (ObjectId of User), hasSeen (bool)}]`
-  * Whether each recipient has read the message
