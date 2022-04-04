@@ -34,7 +34,7 @@
 ## PostDB
 ### addPost (POST)
 * Description: Create a post based on parameters. Will return `id (postID)` if `success` and `error` otherwise.
-* Parameters: `itemName, itemNumTarget (int), itemNumCurrent (int), pricePerItem (float), itemURL, itemDescription, ownerId (ObjectId of User), ownerName, tags ([string] of tags)`
+* Parameters: `itemName, itemNumTarget (int), itemNumCurrent (int), pricePerItem (float), itemURL, itemDescription, ownerId (ObjectId of User), tags ([string] of tags)`
 * Returns: `success (boolean), id? (ObjectId of Post), error?`
 ### addComment (POST)
 * Description: Add a comment to a specific post 
