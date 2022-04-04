@@ -34,16 +34,16 @@
 ## PostDB
 ### addPost (POST)
 * Description: Create a post based on parameters. Will return `id (postID)` if `success` and `error` otherwise.
-* Parameters: `itemName, itemNumTarget (int), itemNumCurrent (int), pricePerItem (float), itemURL, itemDescription, tags ([string] of tags)`
+* Parameters: `itemName, itemNumTarget (int), itemNumCurrent (int), pricePerItem (float), itemURL, itemDescription, ownerId (ObjectId of User), ownerName, tags ([string] of tags)`
 * Returns: `success (boolean), id? (ObjectId of Post), error?`
 ### addComment (POST)
 * Description: Add a comment to a specific post 
 * Parameters: `authorId (ObjectId of User), postId (ObjectId of Post), content`
-* Returns: `success (boolean), id? (ObjectId of Comment), error?`
+* Returns: `success (boolean), error?`
 ### getPost (GET)
 * Description: Get the details, group info, and comments for a specific post. 
 * Parameters: `id (ObjectId of Post)`
-* Returns: `success (boolean), post: {itemName, itemNumTarget (int), itemNumCurrent (int), pricePerItem (float), itemURL, itemDescription, owner: {firstName, lastName, phone: {countryCode, phonNumber}, email}, group: [{firstName, lastName, quantity}], comments: [{content, author: {firstName, lastname}, createdAt}]?, createdAt, status (int), [tags]}, error?`
+* Returns: `success (boolean), post: {itemName, itemNumTarget (int), itemNumCurrent (int), pricePerItem (float), itemURL, itemDescription, owner: {firstName, lastName, phone: {countryCode, phonNumber}, email}, group: [{firstName, lastName, quantity}], comments: [{content, author: {id, name}, createdAt}]?, createdAt, status (int), [tags]}, error?`
 ### getAllPosts (GET) (INTERNAL)
 * Description: Get all posts sorted in inverse order of creation time.
 * Parameters: (none)
@@ -139,7 +139,6 @@
 * `itemURL (string)`
 * `itemDescription (string)`
 * `ownerID (ObjectId of User)`
-* `ownerName (string)`
 * `group ([{userId (ObjectId of User), quantity (int)}])`
 * `comments ([{content (string), author (ObjectId of User), authorName, createdAt (string)}])`
 * `createdAt (string)`
