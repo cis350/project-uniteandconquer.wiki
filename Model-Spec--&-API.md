@@ -30,6 +30,10 @@
 * Description: Gets most of the user’s information to be displayed on the profile page or the settings page. 
 * Parameters: `id (ObjectId of User)`
 * Returns: `success (boolean), user?: {phone, email, firstName, lastName, [interests], [posts: {id, itemName, itemNumTarget, itemNumCurrent, pricePerItem, ownerName, status, [tags]}], [wishList: {id, itemName, itemNumTarget, itemCurrent, pricePerItem, ownerName, status, [tags]}]}, error?`
+###getChats (GET)
+* Description: Gets all the chats the given user is in 
+* Parameters: `id (ObjectId of User)`
+* Returns: `success (boolean), chats: [{chatId (ObjectId of Chat), chatName, hasUpdates (bool)}], error?`
 
 ## PostDB
 ### addPost (POST)
