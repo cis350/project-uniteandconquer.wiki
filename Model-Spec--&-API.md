@@ -140,7 +140,7 @@
 * `itemDescription (string)`
 * `ownerID (ObjectId of User)`
 * `group ([{userId (ObjectId of User), quantity (int)}])`
-* `comments ([{content (string), author (ObjectId of User), authorName, createdAt (string)}])`
+* `comments ([{content (string), author (ObjectId of User), authorName (string), createdAt (string)}])`
 * `createdAt (string)`
 * `status` (int, `0` = open and target unreached, `1` = open and target reached, `2` = locked, `3` = closed)
   * Locked = no change in members allowed
