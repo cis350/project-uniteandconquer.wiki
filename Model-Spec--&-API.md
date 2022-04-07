@@ -111,6 +111,10 @@
 * Description: Gets chat messages in a given chat in the range specified by `startIdx` (inclusive) and `endIdx` (exclusive) in reverse order by creation time but returned in forward order of creation time. For instance, if `startIdx` is 0 and `endIdx` is 20, gets the 20 newest messages in chronological order. If the total number of chat messages is smaller than the length of the range, return all chat messages in chronological order.
 * Parameters: `chatId (ObjectId of Chat), startIdx (int), endIdx (int)`
 * Returns: `success (boolean), messages: [{author, content, createdAt}], error?`
+### getChatMessagesAfterTime (GET)
+* Description: Gets all chat messages in a given chat after a given timestamp. Returns the messages in an array sorted in chronological order.
+* Parameters: `chatId (ObjectId of Chat), timestamp`
+* Returns: `success (boolean), messages: [{author, content, createdAt}], error?`
 ### createMessage (POST)
 * Description: Creates a message sent by a given user in a given chat with the given content. Returns the id of the message if success and error otherwise.
 * Parameters: `userId` (ObjectId of User), `chatId` (objectID of Chat), `content`
