@@ -1,5 +1,5 @@
 # User Stories
-## Mobile App Features [10.5 + 10 optional]
+## Mobile App Features [9.5 + 10 optional]
 Login / Auth [1]
 As a user, I want to enter my username and password and click the login button, so that I can log in to the system.
 
@@ -26,8 +26,8 @@ As a group owner, I want to click the ‘mark post as fulfilled’ button, so th
 Chat with other users [3]
 As a user, I want to click the chat button, so that I can chat with the people within a group or an individual.
 
-Receive notifications [2]
-As a user, I want to click the manage notification button, so that I can choose the notification modes. (Chat messages, group status updates …)
+Receive notifications [1]
+As a user, I want to see notification updates (Chat messages, group status updates …)
 
 Tag posts [0.5]
 As a user, I want to select at least one tag for my new post when creating a post.
