@@ -130,6 +130,7 @@
 * `firstName (string)`
 * `lastName (string)`
 * `interests ([string] of tags)`
+* `createdAt (string)`
 * `wishList ([ObjectId] of Posts)`
 * `posts ([ObjectId] of Posts)` (posts owned by the user or the user is involved in)
 * `chats ([ObjectId] of Chats)`
