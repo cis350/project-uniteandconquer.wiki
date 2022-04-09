@@ -9,7 +9,7 @@ As a user, I want to click the show wishlist button on my personal page, so that
 Start a new wish item post [0.5]
 As a user, I want to click the post button on the main page, so that I can start a new post and become the owner of the new group.
 
-Add comments to an existing post [0.5]. As a user, I want to put down comment s and click comment button in post detail page, so that I can add a comment to that post.
+Add comments to an existing post [1]. As a user, I want to put down comment s and click comment button in post detail page, so that I can add a comment to that post.
 
 Join an existing wish item group [0.5]
 As a user, I want to click the Join button in an existing wish item group, so that I can be a member of that group.
@@ -35,7 +35,7 @@ As a user, I want to select at least one tag for my new post when creating a pos
 Settings [1]
 As a user, I want to go to the settings page, on which I can change my own account information including phone, email, first name, last name, password (after a second auth validation), and tags I'm interested in.
 
-Filter by tags (optional) [0.5]
+Filter by tags [0.5]
 As a user, I want to click the filter button, so that I can filter on the tags of all posts and only see posts with that tag.
 
 Search for items by keyword (optional) [1.5]
@@ -64,6 +64,7 @@ As a reviewer, I want to click the give reviews button, so that I can give my re
 
 New user registration (optional) [0.5]
 As a user, I want to click the registration button and fill in my info, so that I can register as a new user. 
+
 ## Web App Features (14 + 6 optional)
 Login / Auth [1]
 As a user, I want to enter my username and password and click the login button, so that I can log in to the system.
