@@ -1,5 +1,5 @@
 # User Stories
-## Mobile App Features [9.5 + 10 optional]
+## Mobile App Features [12 + 8.5 optional]
 Login / Auth [1]
 As a user, I want to enter my username and password and click the login button, so that I can log in to the system.
 
@@ -38,7 +38,7 @@ As a user, I want to go to the settings page, on which I can change my own accou
 Filter by tags [0.5]
 As a user, I want to click the filter button, so that I can filter on the tags of all posts and only see posts with that tag.
 
-Search for items by keyword (optional) [1.5]
+Search for items by keyword [1.5]
 As a user, I want to enter the keyword and click the search button, so that I can retrieve all relevant posts.
 
 Search for a user by name (optional) [1.5]
