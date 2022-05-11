@@ -74,8 +74,8 @@ As a user, I want to click the Join button in an existing wish item group, so th
 Leave a wish item group you are in [1]
 As a user, I want to click the “leave” button on the group page, so that I can leave the group. (Creates a notification for other group members.)
 
-Kick a member in the post [1]
-As a post owner, I want to click the "kick" button on the group page, so I can kick a member out of the group.
+Kick a member in the post [0.5]
+As a post owner, I want to click the "kick" button on the group page, so I can kick a member out of the group. (if the user is not the post owner, then he/she cannot kick others.)
 
 Receive notifications [1.5]
 As a user, I want to see live notifications for group status updates of my groups.
