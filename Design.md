@@ -43,9 +43,15 @@ Search for items by keyword [1.5]
 As a user, I want to enter the keyword and click the search button, so that I can retrieve all relevant posts.
 
 
-## Web App Features (13 pts in total)
+## Web App Features (15 pts in total)
 Login / Auth [1]
 As a user, I want to enter my phone number/email and password and click the login button, so that I can log in to the system.
+
+Login Lockout [1]
+As a user, if I enter the password wrong 3 times within the same hour, I am locked out of my account for an hour.
+
+Forgot Password [1]
+As a user, if I forgot my password, I can reset my password by providing both my phone number and email.
 
 New user registration [1]
 As a user, I want to click the registration button and fill in my info, so that I can register as a new user. 
@@ -74,14 +80,14 @@ As a user, I want to see live notifications for group status updates of my group
 Tag posts [0.5]
 As a user, I want to select at least one tag for my new post when creating a post.
 
+Settings - Change Password [1]
+As a user, I want to go to the change password tab of the settings page, on which I can reset my password after a second auth validation.
+
 Filter by tags [0.5]
 As a user, I want to click the filter button, so that I can filter on the tags of all posts and only see posts with that tag.
 
 Search for items by keyword [1.5]
 As a user, I want to enter the keyword and click the search button, so that I can retrieve all relevant posts.
-
-Settings - Change Password [1]
-As a user, I want to go to the change password tab of the settings page, on which I can reset my password after a second auth validation.
 
 
 # User Flow Diagram
