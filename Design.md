@@ -1,39 +1,40 @@
 # User Stories
-## Mobile App Features [12 + 8.5 optional]
+## Mobile App Features [14 pts total]
 Login / Auth [1]
-As a user, I want to enter my username and password and click the login button, so that I can log in to the system.
+As a user, I want to enter my phone number/email and password and click the login button, so that I can log in to the system.
 
-View their list of wish items and posted items [1]
-As a user, I want to click the show wishlist button on my personal page, so that I can see what items are on my Wishlist, and another button to see the posts I'm involved in (created posts).
+Login Lockout [1]
+As a user, if I enter the password wrong 3 times within the same hour, I am locked out of my account for an hour.
+
+Forgot Password [1]
+As a user, if I forgot my password, I can reset my password by providing both my phone number and email.
+
+View their list of posted items [1]
+As a user, I want to view a list of all my posts and the total number of my posts by going to my profile page.
 
 Start a new wish item post [0.5]
 As a user, I want to click the post button on the main page, so that I can start a new post and become the owner of the new group.
 
-Add comments to an existing post [1]. As a user, I want to put down comment s and click comment button in post detail page, so that I can add a comment to that post.
+Add comments to an existing post [1]
+As a user, I want to put down comments and click the comment button on the post detail page, so that I can add a comment to that post.
 
-Join an existing wish item group [0.5]
-As a user, I want to click the Join button in an existing wish item group, so that I can be a member of that group.
+Live Update for Comments [1.5]
+As a user, I want to be able to see others' comments updated live when I'm on a particular post's detail page.
 
-Leave a wish item group you are in [0.5]
-As a user, I want to click the “leave” button on the group page, so that I can leave the group.
+Join an existing wish item group [1]
+As a user, I want to click the Join button in an existing wish item group, so that I can be a member of that group. (Creates a notification for other group members.)
 
-The owner has the power to kick people from their group [1]
-As a group owner, I want to click the kick button on the drop-down page of a group member, so that I can kick the people from my group.
+Leave a wish item group you are in [1]
+As a user, I want to click the “leave” button on the group page, so that I can leave the group. (Creates a notification for other group members.)
 
-Delete the post [0.5]
-As a group owner, I want to click the ‘mark post as fulfilled’ button, so that I can close a group.
-
-Chat with other users [3]
-As a user, I want to click the chat button, so that I can chat with the people within a group or an individual.
-
-Receive notifications [1]
-As a user, I want to see notification updates (Chat messages, group status updates …)
+Receive notifications [1.5]
+As a user, I want to see live notifications for group status updates of my groups.
 
 Tag posts [0.5]
 As a user, I want to select at least one tag for my new post when creating a post.
 
-Settings [1]
-As a user, I want to go to the settings page, on which I can change my own account information including phone, email, first name, last name, password (after a second auth validation), and tags I'm interested in.
+Settings - Change Password [1]
+As a user, I want to go to the change password tab of the settings page, on which I can reset my password after a second auth validation.
 
 Filter by tags [0.5]
 As a user, I want to click the filter button, so that I can filter on the tags of all posts and only see posts with that tag.
@@ -41,93 +42,47 @@ As a user, I want to click the filter button, so that I can filter on the tags o
 Search for items by keyword [1.5]
 As a user, I want to enter the keyword and click the search button, so that I can retrieve all relevant posts.
 
-Search for a user by name (optional) [1.5]
-As a user, I want to enter a person’s name and click the search button, so that I can find the person’s detailed information.
 
-Add/remove friends (optional) [0.5] 
-As a user, I want to click on “friend”/”unfriend” to add or remove a user as a friend.
-
-Show friends list (optional) [0.5]
-As a user, I want to click the ‘show friends wish lists’ button so that I can see what items are in my friend's Wishlist.
-
-Recommend item to friend (optional) [0.5]
-As a user, I want to click the recommend item button, so that I can recommend items from my Wishlist to my friends, and this will auto-generate a chat message.)
-
-Wishlist privacy (optional) [1]
-As a user with friendship, I want to click the hide button, so that I can hide the items in my Wishlist from being seen.
-
-Visibility (optional) [0.5]
-As a user, I want to click the visibility management button, so that I can manage the visibility of my personal information / Wishlist. (Private, only to friend, visible to everyone)
-
-Credit/reputation system (optional) [1.5]
-As a reviewer, I want to click the give reviews button, so that I can give my review to a person from the same group as me.
-
-New user registration (optional) [0.5]
-As a user, I want to click the registration button and fill in my info, so that I can register as a new user. 
-
-## Web App Features (14 + 6 optional)
+## Web App Features (13 pts in total)
 Login / Auth [1]
-As a user, I want to enter my username and password and click the login button, so that I can log in to the system.
+As a user, I want to enter my phone number/email and password and click the login button, so that I can log in to the system.
 
-New user registration [0.5]
+New user registration [1]
 As a user, I want to click the registration button and fill in my info, so that I can register as a new user. 
 
-View their list of wish items [1]
-As a user, I want to click the show wishlist button on my personal page, so that I can see what items are on my Wishlist.
+View their list of posted items [1]
+As a user, I want to view a list of all my posts and the total number of my posts by going to my profile page.
 
 Start a new wish item post [0.5]
 As a user, I want to click the post button on the main page, so that I can start a new post and become the owner of the new group.
 
-Join an existing wish item group [0.5]
-As a user, I want to click the Join button in an existing wish item group, so that I can be a member of that group.
+Add comments to an existing post [1]
+As a user, I want to put down comments and click the comment button on the post detail page, so that I can add a comment to that post.
 
-Leave a wish item group you are in [0.5]
-As a user, I want to click the “leave” button on the group page, so that I can leave the group.
+Live Update for Comments [1.5]
+As a user, I want to be able to see others' comments updated live when I'm on a particular post's detail page.
 
-The owner has the power to kick people from their group [1]
-As a group owner, I want to click the kick button on the drop-down page of a group member, so that I can kick the people from my group.
+Join an existing wish item group [1]
+As a user, I want to click the Join button in an existing wish item group, so that I can be a member of that group. (Creates a notification for other group members.)
 
-Delete the post [0.5]
-As a group owner, I want to click the ‘mark post as fulfilled’ button, so that I can close a group.
+Leave a wish item group you are in [1]
+As a user, I want to click the “leave” button on the group page, so that I can leave the group. (Creates a notification for other group members.)
 
-Chat with other users [3]
-As a user, I want to click the chat button, so that I can chat with the people within a group or an individual.
+Receive notifications [1.5]
+As a user, I want to see live notifications for group status updates of my groups.
 
-Receive notifications [2]
-As a user, I want to click the manage notification button, so that I can choose the notification modes. (Chat messages, group status updates …)
-
-Tags groups [0.5]
-As a group owner, I want to click the add tags button, so that I can add tags to my post.
+Tag posts [0.5]
+As a user, I want to select at least one tag for my new post when creating a post.
 
 Filter by tags [0.5]
 As a user, I want to click the filter button, so that I can filter on the tags of all posts and only see posts with that tag.
 
-Settings [1]
-As a user, I want to go to the settings page, on which I can change my own account information including phone, email, first name, last name, password (after a second auth validation), and tags I'm interested in.
-
 Search for items by keyword [1.5]
 As a user, I want to enter the keyword and click the search button, so that I can retrieve all relevant posts.
 
-Search for a user by name (optional) [1.5]
-As a user, I want to enter a person’s name and click the search button, so that I can find the person’s detailed information.
+Settings - Change Password [1]
+As a user, I want to go to the change password tab of the settings page, on which I can reset my password after a second auth validation.
 
-Add/remove friends (optional) [0.5] 
-As a user, I want to click on “friend”/”unfriend” to add or remove a user as a friend.
-
-Show friends list (optional) [0.5]
-As a user, I want to click the ‘show friends wish lists’ button so that I can see what items are in my friend's Wishlist.
-
-Recommend item to friend (optional) [0.5]
-As a user, I want to click the recommend item button, so that I can recommend items from my Wishlist to my friends, and this will auto-generate a chat message.)
-
-Wishlist privacy (optional) [1]
-As a user with friendship, I want to click the hide button, so that I can hide the items in my Wishlist from being seen.
-
-Visibility (optional) [0.5]
-As a user, I want to click the visibility management button, so that I can manage the visibility of my personal information / Wishlist. (Private, only to friend, visible to everyone)
-
-Credit/reputation system (optional) [1.5]
-As a reviewer, I want to click the give reviews button, so that I can give my review to a person from the same group as me.
 
 # User Flow Diagram
 
