@@ -1,5 +1,5 @@
 # User Stories
-## Mobile App Features [14 pts total]
+## Mobile App Features (14 pts total)
 Login / Auth [1]
 As a user, I want to enter my phone number/email and password and click the login button, so that I can log in to the system.
 
