@@ -43,7 +43,7 @@ Search for items by keyword [1.5]
 As a user, I want to enter the keyword and click the search button, so that I can retrieve all relevant posts.
 
 
-## Web App Features (15 pts in total)
+## Web App Features (15.5 pts in total)
 Login / Auth [1]
 As a user, I want to enter my phone number/email and password and click the login button, so that I can log in to the system.
 
@@ -73,6 +73,9 @@ As a user, I want to click the Join button in an existing wish item group, so th
 
 Leave a wish item group you are in [1]
 As a user, I want to click the “leave” button on the group page, so that I can leave the group. (Creates a notification for other group members.)
+
+Kick a member in the post [1]
+As a post owner, I want to click the "kick" button on the group page, so I can kick a member out of the group.
 
 Receive notifications [1.5]
 As a user, I want to see live notifications for group status updates of my groups.
