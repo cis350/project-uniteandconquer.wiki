@@ -1,1 +1,1 @@
-Welcome to the project-uniteandconquer wiki! Check out the tabs!
+Welcome to the Wiki! Check out the tabs!
